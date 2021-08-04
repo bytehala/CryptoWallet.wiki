@@ -1,4 +1,4 @@
-Welcome to the CryptoWallet wiki!
+# Welcome to the CryptoWallet wiki!
 
 #### Troubleshooting
 
